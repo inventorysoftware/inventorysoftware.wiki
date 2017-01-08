@@ -1,7 +1,7 @@
 # [inventory software](http://inventorysoftwareservices.com) :Business management, Analysis and Marketing
 [inventory software](https://inventorysoftwareservice.blogspot.com) is a system to management your business.There are many inventory software services in the world. We discuss about the features and quality what you need for your perfect inventory software according to your business type.We research about inventory management software and find the best features for you.
 ## Inventory software :Products main key
-Some inventory software keep up according to products id number,some are use bar code(according to id),some use products name and some also use products serial key.
+Some [Inventory Software](https://inventorysoftwareweb.wordpress.com/2017/01/08/inventory-software-business-management-analysis-and-marketing/) keep up according to products id number,some are use bar code(according to id),some use products name and some also use products serial key.
 ## Inventory software : Product name main key
 According to your business you can choice your perfect features.We recommended to use products name for drugs sellers,Confectionary etc which has a definite product name.There are no option name duality.Suppose a drag name is omeprazole.For omeprazole 20 mg you can write the product name omeprazole 20 mg,for omeplazole 40 mg you can write omeprazole 40 mg.And for every generic name every company drags have a different name.So no chance to dual product name.
 Inventory software : Use products serial key for electronics products warranty maintainance
