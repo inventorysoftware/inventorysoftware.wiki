@@ -1,4 +1,4 @@
-[Inventory Software](http://inventorysoftwareservices.com) :Business management, Analysis and Marketing
+# [Inventory Software](http://inventorysoftwareservices.com) :Business management, Analysis and Marketing
 Inventory software is a system to management your business.There are many inventory software services in the world. We discuss about the features and quality what you need for your perfect inventory software according to your business type.We research about inventory management software and find the best features for you.
 Inventory software :Products main key
 Some inventory software keep up according to products id number,some are use bar code(according to id),some use products name and some also use products serial key.
